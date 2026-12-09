@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shankar M — Software Engineer &amp; Full Stack Developer (Laravel 12, Node.js, PostgreSQL, Docker, Playwright CI). 4 live web apps, 15-day notice." />
   <title>SHANKAR M — Software Engineer | Full Stack Developer (Laravel, Node.js)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,8 +355,8 @@
     .project-card:hover {
       transform: scale(1.05);
       z-index: 15;
-      border-color: rgba(255, 255, 255, 0.38);
-      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.85);
+      border-color: rgba(229, 9, 20, 0.72);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.88), 0 0 24px rgba(229, 9, 20, 0.25);
     }
 
     .card-thumb {
@@ -489,10 +490,20 @@
       flex-direction: column;
       justify-content: center;
     }
-    .top10-box h4 { font-size: 0.96rem; font-weight: 700; margin-bottom: 4px; color: #fff; }
+    .top10-box h3 { font-size: 0.96rem; font-weight: 700; margin-bottom: 4px; color: #fff; }
     .top10-box p { font-size: 0.76rem; color: var(--text-muted); }
 
-    /* ================= INFO CARDS ================= */
+    /* ================= INFO CARDS & SCROLL REVEAL ================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
     .grid-row {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -506,14 +517,18 @@
       border-left: 3px solid var(--red);
       border-radius: 6px;
       padding: 16px;
-      transition: transform 0.2s ease, border-color 0.2s ease;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
     }
-    .info-card:hover { transform: translateY(-3px); border-color: rgba(255, 255, 255, 0.3); }
+    .info-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(229, 9, 20, 0.65);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7), 0 0 18px rgba(229, 9, 20, 0.16);
+    }
 
     .info-kicker {
       font-size: 0.72rem;
       font-weight: 700;
-      color: var(--red);
+      color: #ff4d57;
       text-transform: uppercase;
       letter-spacing: 0.8px;
       margin-bottom: 5px;
@@ -1045,7 +1060,7 @@
         <div class="top10-card">
           <div class="top10-num">${i + 1}</div>
           <div class="top10-box">
-            <h4>${s.name}</h4>
+            <h3>${s.name}</h3>
             <p>${s.sub}</p>
           </div>
         </div>
@@ -1106,6 +1121,23 @@
 
     renderProjects();
     renderSkills();
+
+    // Smooth scroll reveal on sections & info cards
+    const revealEls = document.querySelectorAll('.row-section, .info-card');
+    revealEls.forEach(el => el.classList.add('reveal'));
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      revealEls.forEach(el => obs.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('visible'));
+    }
   </script>
 </body>
 </html>
