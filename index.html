@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Shankar M — Software Engineer &amp; Full Stack Developer (Laravel 12, Node.js, PostgreSQL, Docker, Playwright CI). 4 live web apps, 15-day notice." />
-  <title>SHANKAR M — Software Engineer | Full Stack Developer (Laravel, Node.js)</title>
+  <meta name="description" content="Shankar M — Software Engineer &amp; AI-Assisted Full-Stack Developer (Next.js 15, Java 21 Spring Boot, Python FastAPI, Laravel 12, Node.js, Docker). 5 live web apps, 15-day notice." />
+  <title>SHANKAR M — Software Engineer | AI-Assisted Full-Stack Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -342,21 +342,36 @@
 
     /* ================= PROJECT CARDS WITH SCREENSHOTS ================= */
     .project-card {
-      flex: 0 0 305px;
-      background: var(--bg-card);
-      border-radius: 6px;
+      flex: 0 0 308px;
+      background: linear-gradient(180deg, #1b1b1b 0%, #151515 100%);
+      border-radius: 8px;
       overflow: hidden;
-      border: 1px solid var(--border);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 10px 28px rgba(0, 0, 0, 0.45);
       transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
       display: flex;
       flex-direction: column;
     }
 
     .project-card:hover {
-      transform: scale(1.05);
+      transform: translateY(-4px) scale(1.03);
       z-index: 15;
-      border-color: rgba(229, 9, 20, 0.72);
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.88), 0 0 24px rgba(229, 9, 20, 0.25);
+      border-color: rgba(229, 9, 20, 0.78);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.9), 0 0 26px rgba(229, 9, 20, 0.24);
+    }
+
+    .card-index {
+      position: absolute;
+      top: 10px; right: 10px;
+      background: rgba(15, 15, 15, 0.84);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #e5e5e5;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      padding: 2px 8px;
+      border-radius: 3px;
+      z-index: 2;
     }
 
     .card-thumb {
@@ -453,26 +468,31 @@
     }
     .card-footer-btn:hover { background: var(--red); }
 
-    /* ================= TOP 10 SKILLS ================= */
+    /* ================= TOP CORE SKILLS ================= */
     .top10-card {
-      flex: 0 0 220px;
+      flex: 0 0 242px;
       display: flex;
       align-items: center;
       position: relative;
-      padding-left: 44px;
+      padding-left: 52px;
       height: 138px;
       transition: transform 0.22s ease;
     }
-    .top10-card:hover { transform: scale(1.05); }
+    .top10-card.double-digit {
+      flex: 0 0 280px;
+      padding-left: 88px;
+    }
+    .top10-card:hover { transform: scale(1.04); }
 
     .top10-num {
       position: absolute;
-      left: -4px; bottom: -8px;
+      left: 0; bottom: -6px;
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 7.4rem;
+      font-size: 6.8rem;
       line-height: 0.85;
+      letter-spacing: -2px;
       color: #141414;
-      -webkit-text-stroke: 3px #595959;
+      -webkit-text-stroke: 2.5px #666666;
       user-select: none;
       z-index: 1;
     }
@@ -480,9 +500,10 @@
     .top10-box {
       position: relative;
       z-index: 2;
-      background: #202020;
-      border: 1px solid var(--border);
-      border-radius: 6px;
+      background: linear-gradient(180deg, #222222 0%, #1a1a1a 100%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      border-radius: 8px;
       padding: 14px;
       width: 100%;
       height: 122px;
@@ -732,7 +753,7 @@
         <span class="meta-box">Erode · CBE · BLR · CHN</span>
       </div>
       <p class="hero-pitch">
-        Software Engineer &amp; AI-Assisted Full-Stack Developer shipping 4 live web apps on Render (Laravel 12, Node.js, PostgreSQL, Docker) and a Playwright + GitHub Actions E2E automation suite.
+        Software Engineer &amp; AI-Assisted Full-Stack Developer shipping 5 live web apps on Vercel &amp; Render (Next.js 15, Java 21 Spring Boot, Python FastAPI, Laravel 12, Node.js, Docker) and a Playwright + GitHub Actions E2E automation suite.
       </p>
       <div class="hero-actions">
         <a href="assets/SHANKAR_M_RESUME.pdf" target="_blank" rel="noopener" class="btn-play">▶ View Resume PDF</a>
@@ -748,7 +769,7 @@
       </div>
       <div class="stats-mini-grid">
         <div class="stat-tile">
-          <div class="stat-num">4 LIVE</div>
+          <div class="stat-num">5 LIVE</div>
           <div class="stat-label">Deployed Web Apps</div>
         </div>
         <div class="stat-tile">
@@ -766,9 +787,11 @@
       </div>
       <div class="stack-pills">
         <span class="stack-pill">AI-Assisted Dev</span>
+        <span class="stack-pill">Next.js 15</span>
+        <span class="stack-pill">Java 21 Spring</span>
+        <span class="stack-pill">Python FastAPI</span>
         <span class="stack-pill">Laravel 12</span>
         <span class="stack-pill">Node.js</span>
-        <span class="stack-pill">PostgreSQL</span>
         <span class="stack-pill">Docker</span>
         <span class="stack-pill">Playwright + TS</span>
       </div>
@@ -781,7 +804,7 @@
     <!-- ROW 1: TRENDING NOW (PROJECTS) -->
     <section class="row-section" id="projects">
       <div class="row-header">
-        <h2 class="row-title">Trending Now — Shipped Projects</h2>
+        <h2 class="row-title" id="projectsTitle">Trending Now — Shipped Projects</h2>
         <span class="row-sub">Click any card for tech stack, demo login &amp; live links</span>
       </div>
       <div class="carousel-wrap">
@@ -791,10 +814,10 @@
       </div>
     </section>
 
-    <!-- ROW 2: TOP 10 SKILLS -->
+    <!-- ROW 2: TOP CORE SKILLS -->
     <section class="row-section" id="skills">
       <div class="row-header">
-        <h2 class="row-title">My Top 10 Core Skills</h2>
+        <h2 class="row-title" id="skillsTitle">My Top 13 Core Skills</h2>
         <span class="row-sub">Core stack from shipped projects</span>
       </div>
       <div class="carousel-wrap">
@@ -812,9 +835,9 @@
       </div>
       <div class="grid-row">
         <div class="info-card">
-          <div class="info-kicker">Full-Stack Delivery</div>
-          <h3>4 Live Cloud Applications</h3>
-          <p>Shipped Master Matrimony, Master Clothes, Master Canteen, and TextileHub Erode to Render Cloud using Docker, PostgreSQL, and SQLite.</p>
+          <div class="info-kicker">Full-Stack &amp; AI Delivery</div>
+          <h3>5 Live Cloud Applications</h3>
+          <p>Shipped RoadPulse AI (Vercel + Render), Master Matrimony, Master Clothes, Master Canteen, and TextileHub Erode using Next.js, Java 21, Python AI, Laravel 12, and Docker.</p>
         </div>
         <div class="info-card">
           <div class="info-kicker">QA Automation</div>
@@ -1042,7 +1065,7 @@
       { name: 'Laravel 12 & PHP', sub: 'MVC, Auth, Blade, Eloquent' },
       { name: 'Playwright + TS', sub: 'E2E Testing & Bug Detection' },
       { name: 'PostgreSQL & SQL', sub: 'MySQL, SQLite, Relational DBs' },
-      { name: 'Docker & Render', sub: 'Containers & Cloud Deployment' },
+      { name: 'Docker & Cloud', sub: 'Containers, Vercel & Render Deploy' },
       { name: 'Filament 5 & Livewire', sub: 'Rapid Enterprise Admin UI' },
       { name: 'OCR & PDF Suites', sub: 'Tesseract.js, DomPDF, jsPDF' },
       { name: 'GitHub Actions CI', sub: 'Automated Test Pipelines' },
@@ -1054,12 +1077,15 @@
     }
 
     function renderProjects() {
+      const titleEl = document.getElementById('projectsTitle');
+      if (titleEl) titleEl.textContent = `Trending Now — ${PROJECTS.length} Shipped Projects`;
       const track = document.getElementById('projectsTrack');
       track.innerHTML = PROJECTS.map((p, idx) => `
         <article class="project-card">
           <div class="card-thumb">
             <img src="${p.img}" alt="${p.title} screenshot" loading="lazy" />
             <span class="card-badge">${p.badge}</span>
+            <span class="card-index">#0${idx + 1}</span>
             <h3 class="card-thumb-title">${p.title}</h3>
           </div>
           <div class="card-body">
@@ -1076,9 +1102,11 @@
     }
 
     function renderSkills() {
+      const titleEl = document.getElementById('skillsTitle');
+      if (titleEl) titleEl.textContent = `My Top ${TOP_SKILLS.length} Core Skills`;
       const track = document.getElementById('skillsTrack');
       track.innerHTML = TOP_SKILLS.map((s, i) => `
-        <div class="top10-card">
+        <div class="top10-card ${i + 1 >= 10 ? 'double-digit' : ''}">
           <div class="top10-num">${i + 1}</div>
           <div class="top10-box">
             <h3>${s.name}</h3>
